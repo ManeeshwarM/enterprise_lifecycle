@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+.pytest_cache/
+.env
+*.log
+.DS_Store
+*.tfstate
+*.tfstate.backup
+.terraform/
+node_modules/
